@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "label": "alpha",
+      "weight": 10.0,
+      "links_on": []
+    },
+    {
+      "id": 2,
+      "label": "beta",
+      "weight": 5.0,
+      "links_on": []
+    },
+    {
+      "id": 3,
+      "label": "gamma",
+      "weight": 8.0,
+      "links_on": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "label": "delta",
+      "weight": 7.0,
+      "links_on": [
+        2
+      ]
+    },
+    {
+      "id": 5,
+      "label": "3",
+      "weight": 2.0,
+      "links_on": []
+    }
+  ]
+}

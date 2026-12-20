@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+desktop.ini
+*.tmp
+plan.json
+plan.csv
+history.json
+plans.json
+bundle.json
+big.json
